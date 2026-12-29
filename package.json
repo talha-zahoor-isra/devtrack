@@ -1,0 +1,1 @@
+{"name":"devtrack","private":true,"workspaces":["client","server"],"scripts":{"dev":"concurrently \"npm run dev -w server\" \"npm run dev -w client\"","seed":"npm run seed -w server","test":"npm test --workspaces","build":"npm run build -w client"},"devDependencies":{"concurrently":"^9"}}
