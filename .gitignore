@@ -2,3 +2,15 @@ node_modules
 dist
 .env
 *.log
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+crash.log
+crash.*.log
+
+# Terraform environment variables
+infrastructure/environments/*/terraform.tfvars

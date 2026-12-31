@@ -1,0 +1,25 @@
+aws_region       = "us-east-1"
+project_name     = "devtrack"
+environment      = "production"
+
+# Confirm these AZs are available in your account/region.
+availability_zones  = ["us-east-1a", "us-east-1b"]
+public_subnet_cidrs = ["10.40.1.0/24", "10.40.2.0/24"]
+
+github_repository = "talha-zahoor-isra/devtrack"
+github_branch     = "main"
+
+# Change this to the actual Express listening port discovered in server code.
+container_port    = 5000
+health_check_path = "/health"
+
+desired_count = 1
+task_cpu      = 256
+task_memory   = 512
+
+# Must exist in ECR before the first ECS service deployment.
+initial_image_tag = "bootstrap"
+
+log_retention_days    = 7
+alarm_email           = ""
+cloudfront_price_class = "PriceClass_100"
